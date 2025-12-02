@@ -5,8 +5,8 @@ import sys
 from methods import print_error
 
 
-libname = "EXTENSION-NAME"
-projectdir = "demo"
+libname = "roi"
+projectdir = "roiproj"
 
 localEnv = Environment(tools=["default"], PLATFORM="")
 
